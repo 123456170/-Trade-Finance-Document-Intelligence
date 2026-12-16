@@ -1,0 +1,13 @@
+# Trade Finance Document Intelligence — CPU-only, no API keys
+streamlit
+pandas
+numpy
+pillow
+opencv-python-headless
+pypdfium2
+
+# Optional: real OCR on uploaded scans (heavy install, CPU).
+# The app auto-detects PaddleOCR if present; otherwise it runs
+# the synthetic extraction pipeline and PDF text extraction.
+# paddlepaddle
+# paddleocr
